@@ -1,0 +1,6 @@
+{
+  "name": "EKQ Əsasları və Əsas Xüsusiyyətlər",
+  "description": "EKQ əsasları, ritm təsvirləri və interaktiv kardiogram simulyatoru və bələdçisi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
